@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Production builds
+dist/
+build/
+
+# Local Environment Secret Variables
+.env
+.env.local
+
+# Operating System system junk files
+.DS_Store
+Thumbs.db
